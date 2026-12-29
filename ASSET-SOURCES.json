@@ -1,0 +1,16 @@
+{
+  "appIcons": [
+    {
+      "id": "cloudflared",
+      "name": "Cloudflared",
+      "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/cloudflare.svg",
+      "upstream": "https://www.cloudflare.com/logo/",
+      "blob_sha": "a1cf2d6d3da27594b1862e5e9dde12e2629e0361",
+      "license": {
+        "type": "Not specified in source metadata; check upstream"
+      },
+      "brand_guidelines": "https://www.cloudflare.com/trademark/",
+      "modification": "SVG path retained; root fill set to brand color or contrast-neutral fill."
+    }
+  ]
+}
